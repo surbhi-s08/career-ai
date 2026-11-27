@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #eaf2f5; background: #07121d; font-synthesis: none; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+.page { max-width: 1120px; margin: 0 auto; padding: 28px 24px 20px; }
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 8px 0 40px; }
+.brand { font: 700 20px 'Manrope', sans-serif; letter-spacing: -.5px; }
+.brand-mark { color: #5eead4; margin-right: 8px; }
+.nav-label, .eyebrow { color: #7ddbd0; font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+.hero { padding: 34px 0 40px; max-width: 720px; }
+h1 { font: 800 clamp(42px, 7vw, 76px)/1.05 'Manrope', sans-serif; letter-spacing: -3px; margin: 18px 0; }
+h1 span { color: #5eead4; }
+.intro { color: #a9bdca; font-size: 18px; line-height: 1.7; max-width: 600px; }
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.card { background: #102333; border: 1px solid #1c394b; border-radius: 18px; padding: 24px; min-height: 220px; }
+.number { color: #5eead4; font-weight: 700; font-size: 13px; }
+h2 { font: 700 22px 'Manrope', sans-serif; margin: 18px 0 10px; }
+.card p, .muted { color: #a9bdca; line-height: 1.6; font-size: 14px; }
+.tag { display: inline-block; margin-top: 12px; color: #8de8db; background: #143a3c; border-radius: 20px; padding: 7px 11px; font-size: 12px; }
+.planner { display: grid; grid-template-columns: 1fr 1fr; gap: 42px; background: #0c1c29; border: 1px solid #1c394b; border-radius: 20px; padding: 28px; margin-top: 22px; }
+.planner h2 { font-size: 26px; }
+form { display: flex; flex-direction: column; gap: 10px; }
+label { color: #c7d6df; font-size: 13px; margin-top: 6px; }
+input { width: 100%; background: #07121d; border: 1px solid #294658; border-radius: 10px; padding: 13px 14px; color: white; font: inherit; }
+input:focus { outline: 2px solid #5eead4; border-color: transparent; }
+button { background: #5eead4; color: #05201f; border: 0; border-radius: 10px; padding: 14px; margin-top: 8px; font: 700 14px 'DM Sans', sans-serif; cursor: pointer; }
+button span { float: right; font-size: 18px; }
+.result { color: #9fe9df; font-size: 13px; line-height: 1.5; }
+footer { color: #6f8796; text-align: center; font-size: 12px; padding: 26px 0 10px; }
+@media (max-width: 760px) { .cards { grid-template-columns: 1fr; } .planner { grid-template-columns: 1fr; gap: 18px; } .nav-label { font-size: 9px; } h1 { letter-spacing: -1.5px; } }
