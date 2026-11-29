@@ -4,7 +4,7 @@ An AI-powered career development platform that helps students make smarter caree
 
 Built for students who want to understand their career goals, identify the skills they need, and plan their learning journey.
 
-DEPLOYED WEB LINK : https://career-ai-wine-psi.vercel.app
+
 
 ## ✨ Features
 
@@ -80,8 +80,7 @@ Demo video link: https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD64
 
 - **GitHub Repository:** https://github.com/surbhi-s08/career-ai
 
-## Deployed website :
-https://career-ai-wine-psi.vercel.app
+
 
 ## 🚀 Future Scope
 
