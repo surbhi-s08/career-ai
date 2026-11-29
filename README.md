@@ -103,7 +103,8 @@ The Gemini API key is stored in `backend/.env` and accessed through environment 
 
 ## 📸 Screenshots
 
-Screenshots of the application will be added here.
+Screenshots of the application are added in drive .
+https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD649mVpEWJXW?usp=drive_link
 
 ## 🎥 Demo Video
 
