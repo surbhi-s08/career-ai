@@ -1,27 +1,52 @@
 
 import React, { useState } from "react";
 
-const initialSkills = ["Python", "SQL", "Communication"];
+const initialSkills = [
+  { name: "Python", level: "Intermediate" },
+  { name: "SQL", level: "Beginner" },
+  { name: "Communication", level: "Intermediate" }
+];
 
 export default function App() {
   const [education, setEducation] = useState("2nd Year");
   const [goal, setGoal] = useState("");
-  const [skills, setSkills] = useState(initialSkills.join(", "));
+  const [skills, setSkills] = useState(initialSkills);
   const [interests, setInterests] = useState("");
   const [studyHours, setStudyHours] = useState("2");
   const [result, setResult] = useState(null);
   const [loading, setLoading] = useState(false);
 
+  function addSkill() {
+    setSkills([...skills, { name: "", level: "Beginner" }]);
+  }
+
+  function updateSkill(index, field, value) {
+    const updatedSkills = [...skills];
+    updatedSkills[index] = {
+      ...updatedSkills[index],
+      [field]: value
+    };
+    setSkills(updatedSkills);
+  }
+
+  function removeSkill(index) {
+    setSkills(skills.filter((_, i) => i !== index));
+  }
+
   async function createRoadmap(event) {
     event.preventDefault();
+
+    const validSkills = skills
+      .filter((skill) => skill.name.trim())
+      .map((skill) => ({
+        name: skill.name.trim(),
+        level: skill.level
+      }));
 
     const profile = {
       education,
       careerGoal: goal,
-      skills: skills
-        .split(",")
-        .map((skill) => skill.trim())
-        .filter(Boolean),
+      skills: validSkills,
       interests: interests
         .split(",")
         .map((interest) => interest.trim())
@@ -138,13 +163,55 @@ export default function App() {
             required
           />
 
-          <label htmlFor="skills">Current skills (comma separated)</label>
-          <input
-            id="skills"
-            value={skills}
-            onChange={(event) => setSkills(event.target.value)}
-            placeholder="Python, SQL, communication"
-          />
+          <div className="skill-heading">
+            <label>Skill Assessment</label>
+            <p className="muted">
+              Add your skills and select your current proficiency level.
+            </p>
+          </div>
+
+          {skills.map((skill, index) => (
+            <div className="skill-row" key={index}>
+              <input
+                type="text"
+                value={skill.name}
+                onChange={(event) =>
+                  updateSkill(index, "name", event.target.value)
+                }
+                placeholder="Enter skill name"
+                aria-label={`Skill ${index + 1}`}
+              />
+
+              <select
+                value={skill.level}
+                onChange={(event) =>
+                  updateSkill(index, "level", event.target.value)
+                }
+                aria-label={`Proficiency level for skill ${index + 1}`}
+              >
+                <option>Beginner</option>
+                <option>Intermediate</option>
+                <option>Advanced</option>
+              </select>
+
+              <button
+                type="button"
+                className="remove-skill"
+                onClick={() => removeSkill(index)}
+                aria-label={`Remove skill ${index + 1}`}
+              >
+                ×
+              </button>
+            </div>
+          ))}
+
+          <button
+            type="button"
+            className="add-skill"
+            onClick={addSkill}
+          >
+            + Add another skill
+          </button>
 
           <label htmlFor="interests">Interests (comma separated)</label>
           <input
@@ -190,6 +257,21 @@ export default function App() {
                     ))}
                   </ul>
 
+                  <h3>Skill Assessment Results</h3>
+                  {result.skillAnalysis?.length > 0 ? (
+                    result.skillAnalysis.map((item, index) => (
+                      <article className="card" key={index}>
+                        <h4>{item.skill}</h4>
+                        <p>Current level: {item.currentLevel}</p>
+                        <p>Expected level: {item.expectedLevel}</p>
+                        <p>Status: {item.status}</p>
+                        <p>{item.recommendation}</p>
+                      </article>
+                    ))
+                  ) : (
+                    <p>No detailed skill assessment was returned.</p>
+                  )}
+
                   <h3>Required skills</h3>
                   <ul>
                     {result.requiredSkills?.map((item, index) => (
@@ -220,13 +302,6 @@ export default function App() {
                       <p>{week.task}</p>
                     </article>
                   ))}
-
-                  {result.isMock && (
-                    <p className="muted">
-                      This is a sample roadmap for testing. AI personalization
-                      will be connected later.
-                    </p>
-                  )}
                 </>
               )}
             </section>
