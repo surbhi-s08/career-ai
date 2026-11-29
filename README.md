@@ -36,42 +36,6 @@ Each roadmap is generated using the student's submitted information rather than 
 | Google Gemini API | AI-powered career guidance |
 | CSS | User interface styling |
 
-## ⚙️ Getting Started
-
-### Prerequisites
-
-- Node.js (LTS recommended)
-- npm
-- Git
-- Google Gemini API key
-
-### 1. Clone the Repository
-
-```bash
-git clone https://github.com/surbhi-s08/career-ai.git
-cd career-ai
-```
-
-### 2. Set Up the Backend
-
-```bash
-cd backend
-npm install
-```
-
-Create a `.env` file inside the `backend` folder:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-```
-
-Replace `your_gemini_api_key` with your own Gemini API key.
-
-Start the backend:
-
-```bash
-npm start
-```
 
 Backend runs at:
 
@@ -81,7 +45,7 @@ Health check:
 
 `http://localhost:5000/api/health`
 
-### 3. Set Up the Frontend
+### Frontend
 
 Open a new terminal:
 
