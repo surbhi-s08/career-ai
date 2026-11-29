@@ -107,7 +107,7 @@ Screenshots of the application will be added here.
 
 ## 🎥 Demo Video
 
-Demo video link: *To be added.*
+Demo video link: https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD649mVpEWJXW?usp=sharing
 
 ## 🔗 Project Links
 
