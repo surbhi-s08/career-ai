@@ -481,7 +481,7 @@ app.post("/api/auth/register", async (req, res) => {
     });
 
   } catch (error) {
-    console.error("Registration Error:", error.message);
+    console.error("Registration Error:", error);
 
     if (error.code === "ER_DUP_ENTRY") {
       return res.status(409).json({
