@@ -19,7 +19,7 @@ export default function Dashboard() {
     const fetchHistory = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/career-history",
+          "https://career-ai-backend-txjt.onrender.com/api/career-history",
           {
             headers: {
               Authorization: `Bearer ${token}`

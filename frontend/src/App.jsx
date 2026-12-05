@@ -8,6 +8,7 @@ const initialSkills = [
 ];
 
 export default function App() {
+  const API_URL = import.meta.env.VITE_API_URL;
   const [education, setEducation] = useState("2nd Year");
   const [goal, setGoal] = useState("");
   const [skills, setSkills] = useState(initialSkills);
@@ -58,7 +59,7 @@ export default function App() {
     setResult(null);
 
     try {
-      const response = await fetch("http://localhost:5000/api/roadmap", {
+      const response = await fetch(`${API_URL}/api/roadmap`, {
         method: "POST",
         headers: {
           "Content-Type": "application/json"

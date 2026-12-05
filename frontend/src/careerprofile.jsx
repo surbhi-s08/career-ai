@@ -136,6 +136,8 @@ function getTaskText(task) {
 }
 
 export default function CareerProfile() {
+  
+  const API_URL = import.meta.env.VITE_API_URL;
   const { token } = useAuth();
   const navigate = useNavigate();
 
@@ -212,7 +214,7 @@ const [projectsError, setProjectsError] = useState("");
 
     try {
       const response = await fetch(
-        "http://localhost:5000/api/career-requirements",
+        `${API_URL}/api/career-requirements`,
         {
           method: "POST",
           headers: {
@@ -361,7 +363,7 @@ const [projectsError, setProjectsError] = useState("");
       ];
 
       const response = await fetch(
-        "http://localhost:5000/api/roadmap",
+        `${API_URL}/api/roadmap`,
         {
           method: "POST",
           headers: {
@@ -450,7 +452,7 @@ const [projectsError, setProjectsError] = useState("");
       ];
 
       const response = await fetch(
-        "http://localhost:5000/api/project-recommendations",
+        `${API_URL}/api/project-recommendations`,
         {
           method: "POST",
           headers: {
