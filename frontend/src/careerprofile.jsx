@@ -605,7 +605,7 @@ const [projectsError, setProjectsError] = useState("");
 
           {/* Skills */}
           <div className="profile-section">
-            <h2>Skills & Skill Levels</h2>
+            <h2>Skills & Levels</h2>
 
             <div className="skills-list">
               {skills.map((skill, index) => (
