@@ -600,23 +600,8 @@ const [projectsError, setProjectsError] = useState("");
                 setAnalysisVisible(false);
               }}
             />
+            </div>
 
-            <button
-              type="button"
-              onClick={loadCareerRequirements}
-              disabled={requirementsLoading}
-            >
-              {requirementsLoading
-                ? "Loading Requirements..."
-                : "Load Career Requirements"}
-            </button>
-
-            {requirementsError && (
-              <p className="error-message">
-                {requirementsError}
-              </p>
-            )}
-          </div>
 
           {/* Skills */}
           <div className="profile-section">
@@ -676,6 +661,24 @@ const [projectsError, setProjectsError] = useState("");
             rows={2}
           />
         </div>
+{/* Load Career Requirements */}
+<div className="profile-section requirements-loader">
+  <button
+    type="button"
+    onClick={loadCareerRequirements}
+    disabled={requirementsLoading}
+  >
+    {requirementsLoading
+      ? "Loading Requirements..."
+      : "Load Career Requirements"}
+  </button>
+
+  {requirementsError && (
+    <p className="error-message">
+      {requirementsError}
+    </p>
+  )}
+</div>
 
         {/* Career Requirements Checklist */}
         {requirements.length > 0 && (
