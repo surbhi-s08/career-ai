@@ -1,28 +1,35 @@
-# Career AI – Your Personal AI Career Guide 🚀
+# 🚀 Career AI – Your Personal AI Career Guide
 
-An AI-powered career development platform that helps students make smarter career decisions through personalized career roadmaps, skill-gap analysis, and actionable learning recommendations.
+An AI-powered career development platform that helps students make smarter career decisions through personalised career roadmaps, skill-gap analysis, and actionable learning recommendations.
 
-Built for students who want to understand their career goals, identify the skills they need, and plan their learning journey.
+Career AI is designed to help students understand their career goals, identify the skills they need, and plan their learning journey with the help of Google's Gemini AI.
 
+## 🌐 Live Demo
 
+**Live Website:** https://career-ai-wine-psi.vercel.app/
+
+**GitHub Repository:** https://github.com/surbhi-s08/career-ai
+
+---
 
 ## ✨ Features
 
-- **Personalized Career Roadmaps:** Generate career roadmaps based on your education, career goal, current skills, interests, and daily study hours.
-- **AI-Powered Recommendations:** Get personalized suggestions using Google's Gemini AI.
-- **Skill Gap Analysis:** Identify the skills you already have and the skills you need to develop.
-- **Learning Roadmap:** Get a structured weekly learning plan.
-- **Career Guidance:** Discover strengths and recommendations aligned with your career goal.
+- **Personalised Career Roadmaps:** Generate career roadmaps based on education, career goals, current skills, interests, and daily study hours.
+- **AI-Powered Recommendations:** Receive personalised career suggestions using Google's Gemini AI.
+- **Skill Gap Analysis:** Identify existing skills and understand which additional skills need improvement.
+- **Weekly Learning Roadmap:** Get a structured weekly learning plan based on your career goals.
+- **Career Guidance:** Discover strengths and receive recommendations aligned with your career aspirations.
 
 ## 🤖 AI Integration
 
-Career AI uses the Google Gemini API to analyze student profiles and generate personalized career guidance.
+Career AI integrates the Google Gemini API to analyse student profiles and generate personalised career guidance.
 
 The AI generates:
+
 - Student strengths
 - Required skills
 - Skill gaps
-- Personalized recommendations
+- Personalised recommendations
 - Weekly learning roadmaps
 
 Each roadmap is generated using the student's submitted information rather than fixed sample responses.
@@ -31,56 +38,31 @@ Each roadmap is generated using the student's submitted information rather than 
 
 | Technology | Purpose |
 |---|---|
-| React.js | Frontend |
-| Vite | Frontend development |
+| React.js | Frontend development |
+| Vite | Frontend tooling |
 | Node.js | Backend runtime |
 | Express.js | Backend API |
 | Google Gemini API | AI-powered career guidance |
 | CSS | User interface styling |
-
-
-Backend runs at:
-
-`http://localhost:5000`
-
-Health check:
-
-`http://localhost:5000/api/health`
-
-### Frontend
-
-Open a new terminal:
-
-```bash
-cd frontend
-npm install
-npm run dev
-```
-
-Open the local Vite URL shown in your terminal, usually:
-
-`http://localhost:5173`
+| MySQL | Database |
 
 ## 🔐 Environment Variables
 
-The Gemini API key is stored in `backend/.env` and accessed through environment variables.
+The Gemini API key and other configuration values are stored in environment variables.
 
-**Important:** Never upload your `.env` file or expose your API key publicly.
+Configure the required backend environment variables in `backend/.env` and your database connection settings as needed.
+
+**Important:** Never upload `.env` files, database credentials, or API keys to GitHub.
 
 ## 📸 Screenshots
 
-Screenshots of the application are added in drive .
-https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD649mVpEWJXW?usp=drive_link
+Explore screenshots of the application:
+
+[View Career AI Screenshots](https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD649mVpEWJXW?usp=drive_link)
 
 ## 🎥 Demo Video
 
-Demo video link: https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD649mVpEWJXW?usp=sharing
-
-## 🔗 Project Links
-
-- **GitHub Repository:** https://github.com/surbhi-s08/career-ai
-
-
+[Watch the Career AI Project Demo](https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD649mVpEWJXW?usp=sharing)
 
 ## 🚀 Future Scope
 
@@ -89,6 +71,12 @@ Demo video link: https://drive.google.com/drive/folders/1f9AFw7g-pnWr7Eh_iMDYD64
 - Progress tracking
 - Internship and opportunity recommendations
 
-## 👩‍💻 Built With
+## 👩‍💻 About the Project
 
-Developed as an AI-powered career development platform for students, with the goal of making career planning more personalized, accessible, and actionable.
+Career AI was developed as an AI-powered career development project for students, with the goal of making career planning more personalised, accessible, and actionable.
+
+This project provided practical experience in full-stack web development, API integration, database connectivity, and Generative AI.
+
+---
+
+**Built with curiosity, creativity, and a passion for learning. 💜**
